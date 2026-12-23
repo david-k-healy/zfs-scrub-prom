@@ -1,0 +1,1 @@
+Scans a directory glob of ZFS scrub status files and prints Prometheus textfile metrics while safely handling empty inputs.
